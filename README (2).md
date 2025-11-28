@@ -6,9 +6,9 @@ Course Code: ENCS351
 
 Program: B.Tech CSE(AI/ML)
 
-Student:  Krish Agarwal
+Student:  NIDHI
 
-Roll No.: 2301730146
+Roll No.: 2301730140
 
 # Overview
 
